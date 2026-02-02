@@ -36,7 +36,6 @@ data/
 # =========================
 # Vector store / embeddings
 # =========================
-embedding/
 vector_store/
 *.index
 
