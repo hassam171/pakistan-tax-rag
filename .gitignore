@@ -1,0 +1,51 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# =========================
+# Virtual environments
+# =========================
+.venv/
+venv/
+env/
+
+# =========================
+# PyCharm
+# =========================
+.idea/
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Data (DO NOT COMMIT)
+# =========================
+data/
+# or if you want to be more specific:
+# data/pdfs/
+# data/texts/
+# data/chunks/
+
+# =========================
+# Vector store / embeddings
+# =========================
+embedding/
+vector_store/
+*.index
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Logs
+# =========================
+*.log
